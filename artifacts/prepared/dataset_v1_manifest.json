@@ -1,0 +1,9 @@
+{
+    "prepared_at": "2026-12-21T23:44:51.583092",
+    "dataset": "/mnt/c/Users/tooli/support-ticket-routing/eval/dataset_v1.jsonl",
+    "sha256": "19963ffa1360bbcf5a71996a0aceb34675509d6773fb341cfcfdf03c12a21ee9",
+    "total_records": 18,
+    "valid_records": 16,
+    "invalid_records": 2,
+    "dataset_version": "dataset_v1"
+}

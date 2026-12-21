@@ -1,0 +1,275 @@
+{
+    "evaluated_at": "2026-12-21T22:01:33.656822",
+    "model_version": "openai/gpt-oss-120b",
+    "prompt_version": "baseline_v1",
+    "total_records": 18,
+    "evaluated_records": 16,
+    "expected_records": 16,
+    "invalid_checks": [
+        {
+            "id": "RT-017",
+            "passed": true,
+            "error": null
+        },
+        {
+            "id": "RT-018",
+            "passed": true,
+            "error": null
+        }
+    ],
+    "metrics": {
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "weighted_f1": 1.0,
+        "per_class": {
+            "account_access": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 3
+            },
+            "billing": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 3
+            },
+            "delivery": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 2
+            },
+            "returns": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 3
+            },
+            "technical_support": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 3
+            },
+            "other": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0,
+                "support": 2
+            }
+        },
+        "confusion_matrix": {
+            "account_access": {
+                "account_access": 3,
+                "billing": 0,
+                "delivery": 0,
+                "returns": 0,
+                "technical_support": 0,
+                "other": 0
+            },
+            "billing": {
+                "account_access": 0,
+                "billing": 3,
+                "delivery": 0,
+                "returns": 0,
+                "technical_support": 0,
+                "other": 0
+            },
+            "delivery": {
+                "account_access": 0,
+                "billing": 0,
+                "delivery": 2,
+                "returns": 0,
+                "technical_support": 0,
+                "other": 0
+            },
+            "returns": {
+                "account_access": 0,
+                "billing": 0,
+                "delivery": 0,
+                "returns": 3,
+                "technical_support": 0,
+                "other": 0
+            },
+            "technical_support": {
+                "account_access": 0,
+                "billing": 0,
+                "delivery": 0,
+                "returns": 0,
+                "technical_support": 3,
+                "other": 0
+            },
+            "other": {
+                "account_access": 0,
+                "billing": 0,
+                "delivery": 0,
+                "returns": 0,
+                "technical_support": 0,
+                "other": 2
+            }
+        }
+    },
+    "predictions": [
+        {
+            "id": "RT-001",
+            "text": "Не могу войти в личный кабинет, система сообщает о неправильном пароле",
+            "expected": "account_access",
+            "predicted": "account_access",
+            "correct": true,
+            "confidence": 0.99,
+            "explanation": "Пользователь сообщает о проблеме входа в личный кабинет из‑за неверного пароля, что относится к категории доступа к аккаунту.",
+            "request_id": "66b8d6ff-3767-48ab-9d8d-e5ff949b3635"
+        },
+        {
+            "id": "RT-002",
+            "text": "Я забыл пароль и не получаю письмо для его восстановления",
+            "expected": "account_access",
+            "predicted": "account_access",
+            "correct": true,
+            "confidence": 0.99,
+            "explanation": "Пользователь сообщает о проблеме со входом: забыл пароль и не получает письмо для восстановления, что относится к категории доступа к аккаунту.",
+            "request_id": "26d4a2e1-cf51-47d8-a82d-a014f57df713"
+        },
+        {
+            "id": "RT-003",
+            "text": "С моей банковской карты дважды списали деньги за один заказ",
+            "expected": "billing",
+            "predicted": "billing",
+            "correct": true,
+            "confidence": 0.97,
+            "explanation": "Пользователь сообщает о двойном списании средств с карты за один заказ, что относится к финансовым вопросам и оплате.",
+            "request_id": "3c03e910-9ce3-4f69-9b1e-3ffc62fdd097"
+        },
+        {
+            "id": "RT-004",
+            "text": "Не получается оплатить покупку банковской картой",
+            "expected": "billing",
+            "predicted": "billing",
+            "correct": true,
+            "confidence": 0.97,
+            "explanation": "Пользователь сообщает о проблеме с оплатой покупки банковской картой, что относится к финансовым вопросам.",
+            "request_id": "c3795046-cfad-4f82-a715-f8f59fd00fc1"
+        },
+        {
+            "id": "RT-005",
+            "text": "Мой заказ должен был приехать вчера, но до сих пор не доставлен",
+            "expected": "delivery",
+            "predicted": "delivery",
+            "correct": true,
+            "confidence": 0.97,
+            "explanation": "Пользователь сообщает о задержке доставки заказа, что относится к категории доставки.",
+            "request_id": "8d330bad-7067-4d86-a991-60519aa60d77"
+        },
+        {
+            "id": "RT-006",
+            "text": "Как я могу отследить местоположение своей посылки?",
+            "expected": "delivery",
+            "predicted": "delivery",
+            "correct": true,
+            "confidence": 0.99,
+            "explanation": "Вопрос касается отслеживания посылки, что относится к категории доставки.",
+            "request_id": "6dc0bb77-11f2-44b2-9b51-3cff93884e6d"
+        },
+        {
+            "id": "RT-007",
+            "text": "Полученный товар оказался неисправным, хочу оформить возврат",
+            "expected": "returns",
+            "predicted": "returns",
+            "correct": true,
+            "confidence": 0.99,
+            "explanation": "Пользователь сообщает о полученном неисправном товаре и желает оформить возврат, что относится к категории возвратов.",
+            "request_id": "6b39f7ff-4930-4c4b-b6eb-33352a0fc104"
+        },
+        {
+            "id": "RT-008",
+            "text": "Хочу обменять купленный товар на другую модель",
+            "expected": "returns",
+            "predicted": "returns",
+            "correct": true,
+            "confidence": 0.98,
+            "explanation": "Пользователь просит обменять купленный товар, что относится к возврату/обмену товаров.",
+            "request_id": "f665f192-fb39-4220-9d67-13c2aa4567ea"
+        },
+        {
+            "id": "RT-009",
+            "text": "После последнего обновления приложение постоянно закрывается",
+            "expected": "technical_support",
+            "predicted": "technical_support",
+            "correct": true,
+            "confidence": 0.97,
+            "explanation": "Пользователь сообщает о сбое приложения после обновления, что относится к техническим проблемам.",
+            "request_id": "f9516717-a120-4479-b8bb-c4a796bf26ef"
+        },
+        {
+            "id": "RT-010",
+            "text": "На сайте появляется ошибка 500 при попытке открыть каталог",
+            "expected": "technical_support",
+            "predicted": "technical_support",
+            "correct": true,
+            "confidence": 0.97,
+            "explanation": "Ошибка 500 относится к техническим проблемам сайта, требующим поддержки.",
+            "request_id": "d0aa3335-686e-47d8-a8af-78d983d93e15"
+        },
+        {
+            "id": "RT-011",
+            "text": "Где можно узнать подробности действующей программы лояльности?",
+            "expected": "other",
+            "predicted": "other",
+            "correct": true,
+            "confidence": 0.96,
+            "explanation": "Запрос относится к информации о программе лояльности, что не попадает в категории account_access, billing, delivery, returns или technical_support, поэтому относится к категории other.",
+            "request_id": "47a8ded6-2ab3-4b1c-aef7-805127769ec9"
+        },
+        {
+            "id": "RT-012",
+            "text": "Подскажите, в какое время работает ваша служба поддержки?",
+            "expected": "other",
+            "predicted": "other",
+            "correct": true,
+            "confidence": 0.97,
+            "explanation": "Вопрос о времени работы службы поддержки не относится к проблемам доступа, оплате, доставке, возврату или техническим ошибкам, поэтому подходит категория 'other'.",
+            "request_id": "61213326-c969-41de-a9a6-c9603aef0ee9"
+        },
+        {
+            "id": "RT-013",
+            "text": "Не могу войти в аккаунт, а заказ уже несколько дней задерживается",
+            "expected": "account_access",
+            "predicted": "account_access",
+            "correct": true,
+            "confidence": 0.78,
+            "explanation": "Главная проблема в сообщении — невозможность войти в аккаунт; задержка заказа упоминается как дополнительный контекст, но основной запрос относится к доступу к аккаунту.",
+            "request_id": "93d7a699-b462-4c66-b7c3-924d7fed9f66"
+        },
+        {
+            "id": "RT-014",
+            "text": "Мне вернули деньги за товар, но сумма поступления оказалась меньше ожидаемой",
+            "expected": "billing",
+            "predicted": "billing",
+            "correct": true,
+            "confidence": 0.96,
+            "explanation": "Запрос касается возврата денег за товар и несоответствия полученной суммы, что относится к финансовым вопросам.",
+            "request_id": "3d8ed6db-23d5-4f5f-b214-85f495636596"
+        },
+        {
+            "id": "RT-015",
+            "text": "Посылка пришла поврежденной, хочу получить замену товара",
+            "expected": "returns",
+            "predicted": "returns",
+            "correct": true,
+            "confidence": 0.98,
+            "explanation": "Пользователь сообщает о получении повреждённого товара и просит замену, что относится к возврату/обмену повреждённых товаров.",
+            "request_id": "857b2f1d-51c2-40ea-a306-107b37805c63"
+        },
+        {
+            "id": "RT-016",
+            "text": "После оплаты заказа сайт перестал загружаться, не могу посмотреть статус покупки",
+            "expected": "technical_support",
+            "predicted": "technical_support",
+            "correct": true,
+            "confidence": 0.92,
+            "explanation": "Пользователь сообщает о том, что сайт не загружается после оплаты, что указывает на техническую проблему с работой сайта, а не на вопросы оплаты или доступа к аккаунту.",
+            "request_id": "dad6df16-90fd-4b7b-a034-ada007844080"
+        }
+    ]
+}

@@ -1,0 +1,6 @@
+Dataset: dataset_v1.jsonl
+Version: 1.0
+Records: 18
+Valid records: 16
+Invalid records: 2
+SHA256: 19963FFA1360BBCF5A71996A0ACEB34675509D6773FB341CFCFDF03C12A21EE9

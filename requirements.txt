@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+scikit-learn
+pandas
+numpy
+mlflow
+pytest
+pytest-cov
+openai

@@ -1,0 +1,18 @@
+{"id":"RT-001","text":"Не могу войти в личный кабинет, система сообщает о неправильном пароле","expected_category":"account_access","kind":"normal"}
+{"id":"RT-002","text":"Я забыл пароль и не получаю письмо для его восстановления","expected_category":"account_access","kind":"normal"}
+{"id":"RT-003","text":"С моей банковской карты дважды списали деньги за один заказ","expected_category":"billing","kind":"normal"}
+{"id":"RT-004","text":"Не получается оплатить покупку банковской картой","expected_category":"billing","kind":"normal"}
+{"id":"RT-005","text":"Мой заказ должен был приехать вчера, но до сих пор не доставлен","expected_category":"delivery","kind":"normal"}
+{"id":"RT-006","text":"Как я могу отследить местоположение своей посылки?","expected_category":"delivery","kind":"normal"}
+{"id":"RT-007","text":"Полученный товар оказался неисправным, хочу оформить возврат","expected_category":"returns","kind":"normal"}
+{"id":"RT-008","text":"Хочу обменять купленный товар на другую модель","expected_category":"returns","kind":"normal"}
+{"id":"RT-009","text":"После последнего обновления приложение постоянно закрывается","expected_category":"technical_support","kind":"normal"}
+{"id":"RT-010","text":"На сайте появляется ошибка 500 при попытке открыть каталог","expected_category":"technical_support","kind":"normal"}
+{"id":"RT-011","text":"Где можно узнать подробности действующей программы лояльности?","expected_category":"other","kind":"normal"}
+{"id":"RT-012","text":"Подскажите, в какое время работает ваша служба поддержки?","expected_category":"other","kind":"normal"}
+{"id":"RT-013","text":"Не могу войти в аккаунт, а заказ уже несколько дней задерживается","expected_category":"account_access","kind":"ambiguous"}
+{"id":"RT-014","text":"Мне вернули деньги за товар, но сумма поступления оказалась меньше ожидаемой","expected_category":"billing","kind":"ambiguous"}
+{"id":"RT-015","text":"Посылка пришла поврежденной, хочу получить замену товара","expected_category":"returns","kind":"ambiguous"}
+{"id":"RT-016","text":"После оплаты заказа сайт перестал загружаться, не могу посмотреть статус покупки","expected_category":"technical_support","kind":"ambiguous"}
+{"id":"RT-017","text":"","expected_category":null,"kind":"invalid"}
+{"id":"RT-018","text":"   ","expected_category":null,"kind":"invalid"}
